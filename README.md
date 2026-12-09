@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Saraf Karthik Manikanta 👋
 
 **AI/ML Enthusiast · Full Stack Developer · B.Tech IT Student @ Malla Reddy University, Hyderabad**
