@@ -69,7 +69,7 @@ I believe in the journey:
 
 | Role | Organization | Status |
 |---|---|---|
-| Full Stack Development Intern | APIR2 | Currently Working |
+| Forward-Deployed Engineer | APIR2 | Currently Working |
 
 ---
 
